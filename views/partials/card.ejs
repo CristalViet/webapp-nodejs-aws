@@ -1,0 +1,13 @@
+<div class="card h-100 shadow-sm">
+  <% if (p.image_path) { %>
+    <img class="card-img-top object-fit-cover" style="height: 180px;" src="<%= p.image_path %>" alt="image">
+  <% } %>
+  <div class="card-body">
+    <h5 class="card-title"><%= p.title %></h5>
+    <p class="card-text"><%= p.content %></p>
+  </div>
+  <div class="card-footer bg-white">
+    <small class="text-muted">Posted: <%= new Date(p.created_at).toLocaleString() %></small>
+  </div>
+</div>
+

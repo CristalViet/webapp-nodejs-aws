@@ -1,0 +1,9 @@
+/* Custom tweaks on top of Bootstrap */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
